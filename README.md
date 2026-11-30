@@ -46,8 +46,9 @@ Inside, with the back cover removed (v1.1)
 - `hardware` has the KiCad files.
 - `firmware` has the source code for the STM32 microcontroller that controls
   Anthracite.
-- `enclosure` has the STEP data. The DXF for laser marking is in there too,
-  with the Anthracite name and the Trope logo removed.
+- `enclosure` has the STEP data and [SolidCraft](https://solidcraft.io)
+  files. The DXF for laser marking is in there too, with the Anthracite name
+  and the Trope logo removed.
 - `docs` has the schematics as PDF and PNG, the BOMs and so on.
 
 The user manual, measured data and circuit explanations are published at

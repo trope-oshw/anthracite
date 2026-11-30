@@ -36,6 +36,7 @@ sym-lib-table   text eol=lf
 *.jpeg  binary
 *.pdf   binary
 *.zip   binary
+*.sc    binary
 *.step  binary
 *.stp   binary
 *.STEP  binary

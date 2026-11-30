@@ -10,6 +10,20 @@ Versioning is described in the README. In short: the product and the boards
 carry `vMAJOR.MINOR`, the firmware carries its own semantic version, and the
 two are listed together for each release.
 
+## [Unreleased]
+
+### Documentation
+- Parametric SolidCraft models of the enclosure added:
+  `enclosure/anthracite-enclosure-top.sc`,
+  `enclosure/anthracite-enclosure-bottom.sc` and
+  `enclosure/anthracite-enclosure.sc`. The third model holds both shells in
+  the assembled position of the STEP file, with eight parameters shared by
+  the two shells. The models were rebuilt from the design the STEP file was
+  exported from, and match it in volume, surface area, bounding box and
+  cylindrical faces. They were saved with SolidCraft 0.52.0. The enclosure
+  itself is unchanged. Details are in
+  [enclosure/README.md](enclosure/README.md).
+
 ## [1.1.0] - 2026-11-11
 
 ### Hardware
@@ -121,5 +135,6 @@ First public release.
 - README product photo: a top view of the finished pedal, plus angled, top
   edge and side views.
 
+[Unreleased]: https://github.com/trope-oshw/anthracite/compare/v1.1.0...HEAD
 [1.1.0]: https://github.com/trope-oshw/anthracite/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/trope-oshw/anthracite/releases/tag/v1.0.0

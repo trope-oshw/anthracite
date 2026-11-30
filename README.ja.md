@@ -41,7 +41,7 @@ Anthracite（アンスラサイト）はMIDIで制御できるアナログ・フ
 
 - `hardware`：KiCadのファイル
 - `firmware`：Anthraciteを制御するためのSTM32マイコン用のソースコード
-- `enclosure`：STEPデータ。レーザーマーキング用のDXFも含むが、Anthracite表記とTropeブランドロゴは削除しています。
+- `enclosure`：STEPデータと、[SolidCraft](https://solidcraft.io)ファイル。レーザーマーキング用のDXFも含むが、Anthracite表記とTropeブランドロゴは削除しています。
 - `docs`：回路図のPDFとPNG、BOMなどを含みます。
 
 取扱説明書、測定データ、回路の解説は **https://docs.trope-oshw.org** で公開しており、主要なデータを除き、本リポジトリには重複して掲載していません。
